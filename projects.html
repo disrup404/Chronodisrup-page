@@ -1,125 +1,43 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <script>try { if (localStorage.getItem("chronodisrup-theme") !== "light") document.documentElement.classList.add("dark-theme"); } catch (_) { document.documentElement.classList.add("dark-theme"); }</script>
-    <meta name="theme-color" content="#080c13">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
-        rel="stylesheet">
-    <link rel="stylesheet" href="assets/CSS/site.css">
-    <link rel="stylesheet" href="./assets/CSS/theme-toggle.css">
-    <title>Projects & Technical Work | Chronodisrup</title>
-    <meta name="description" content="Explore Chronodisrup projects and technical work across software development, AI applications and cybersecurity.">
-
-    <link rel="canonical" href="https://chronodisrup.netlify.app/projects.html">
-    <meta property="og:type" content="website">
-    <meta property="og:site_name" content="Chronodisrup">
-    <meta property="og:title" content="Projects & Technical Work | Chronodisrup">
-    <meta property="og:description" content="Explore Chronodisrup projects and technical work across software development, AI applications and cybersecurity.">
-    <meta property="og:url" content="https://chronodisrup.netlify.app/projects.html">
-    <meta name="twitter:card" content="summary">
-    <meta name="twitter:title" content="Projects & Technical Work | Chronodisrup">
-    <meta name="twitter:description" content="Explore Chronodisrup projects and technical work across software development, AI applications and cybersecurity.">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Work & Technical Projects | Chronodisrup</title>
+<meta name="description" content="Chronodisrup projects across software development, AI applications and cybersecurity.">
+<meta name="theme-color" content="#07080a">
+<link rel="canonical" href="https://chronodisrup.netlify.app/projects.html">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Chronodisrup"><meta property="og:title" content="Work & Technical Projects | Chronodisrup"><meta property="og:description" content="Chronodisrup projects across software development, AI applications and cybersecurity."><meta property="og:url" content="https://chronodisrup.netlify.app/projects.html"><meta property="og:image" content="https://chronodisrup.netlify.app/assets/images/chronodisrup-logo.png">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="assets/images/chronodisrup-logo.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
 </head>
-
 <body>
-    <header class="header"><a class="brand" href="index.html"><img src="assets/images/chronodisrup-logo.png"
-                alt="Chronodisrup logo"><span>CHRONODISRUP</span></a>
-        <button class="menu-button" type="button" aria-label="Open navigation" aria-controls="primary-navigation" aria-expanded="false"><span></span><span></span></button>
-        <nav class="nav" id="primary-navigation"><a href="index.html">Home</a><a href="about.html">Company</a><a
-                href="services.html">Services</a>
-                <a href="projects.html">Work</a>
-                <a href="team.html">People</a>
-                <a class="nav-cta" href="contact.html">Contact <b>↗</b></a>
-                
-        
-            <button class="theme-toggle" type="button" aria-label="Switch to light theme" aria-pressed="true"><span class="theme-icon" aria-hidden="true">☼</span><span class="theme-label">Light mode</span></button>
-        </nav>
-    </header>
-    <main>
-        <section class="page-intro wrap">
-            <p class="section-label reveal">SELECTED WORK</p>
-            <h1 class="reveal">Ideas in<br><em>development.</em></h1>
-            <p class="page-lead reveal">A selection of projects and tools across software, AI and security. The
-                portfolio will expand as our company repositories and project documentation are organised.</p>
-        </section>
-        <section class="portfolio wrap">
-            <article class="portfolio-item reveal">
-                <div class="portfolio-visual p-ai">
-                    <div class="mock-window">
-                        <div class="mock-bar"><i></i><i></i><i></i><span>chrono / assistant</span></div>
-                        <div class="mock-chat"><b>How can I help?</b>
-                            <p>Ask a question, explore an idea, or work through a problem.</p>
-                            <div class="mock-input">Message ChronoGPT…</div>
-                        </div>
-                    </div>
-                </div>
-                <div class="portfolio-description">
-                    <p class="section-label">AI / APPLICATION</p>
-                    <h2>ChronoGPT</h2>
-                    <p>An AI assistant project exploring conversational interfaces and lightweight access to AI
-                        capabilities.</p><span>Python · AI · Application</span>
-                </div>
-            </article>
-            <article class="portfolio-item reverse reveal">
-                <div class="portfolio-visual p-cert">
-                    <div class="cert-graphic">
-                        <div class="cert-shield">✓</div>
-                        <div><small>CERTIFICATE STATUS</small><strong>Verified connection</strong><span>TLS /
-                                CERTIFICATE INSPECTION</span></div>
-                    </div>
-                </div>
-                <div class="portfolio-description">
-                    <p class="section-label">SECURITY / TLS</p>
-                    <h2>ChronoCert</h2>
-                    <p>A utility for inspecting TLS certificates and reviewing certificate information.</p><span>Python
-                        · Security · TLS</span>
-                </div>
-            </article>
-            <article class="portfolio-item reveal">
-                <div class="portfolio-visual p-repo">
-                    <div class="terminal">
-                        <div class="terminal-head">repo-scout terminal</div>
-                        <p><i>$</i> repo-scout scan</p>
-                        <p class="terminal-muted">[+] Inspecting repository metadata</p>
-                        <p class="terminal-muted">[+] Mapping project structure</p>
-                        <p class="terminal-success">[✓] Scan complete</p>
-                    </div>
-                </div>
-                <div class="portfolio-description">
-                    <p class="section-label">DEVELOPER TOOLING</p>
-                    <h2>Repo-scout</h2>
-                    <p>A command-line project exploring repository discovery and technical reconnaissance workflows.</p>
-                    <span>Python · CLI · GitHub</span>
-                </div>
-            </article>
-            <div class="portfolio-more">
-                <p class="section-label">MORE IN THE WORKS</p>
-                <p>Chronohash · Chronoghost · Zeect · Exam Preparation</p><a class="underlink"
-                    href="contact.html">Discuss a collaboration <span>↗</span></a>
-            </div>
-        </section>
-    </main>
-    <footer class="footer">
-        <div class="footer-main wrap">
-            <div><a class="brand footer-brand" href="index.html"><img src="assets/images/chronodisrup-logo.png"
-                        alt=""><span>CHRONODISRUP</span></a>
-                <p>Software engineering<br>and cybersecurity.</p>
-            </div>
-            <div class="footer-nav"><a href="services.html">Services</a><a href="projects.html">Work</a><a
-                    href="team.html">People</a><a href="contact.html">Contact</a></div>
-            <div class="footer-note">Independent thinking.<br>Thoughtful engineering.</div>
-        </div>
-        <div class="footer-bottom wrap"><span>© <span data-year></span> Chronodisrup</span><span>SOFTWARE
-                ENGINEERING&nbsp;&nbsp; / &nbsp;&nbsp;CYBERSECURITY</span><a href="#top">BACK TO TOP ↑</a></div>
-    </footer>
-    <script src="assets/JS/site.js"></script>
-    <script src="assets/JS/theme-toggle.js"></script>
+<header><div class="wrap">
+ <a class="brand" href="index.html" aria-label="Chronodisrup home"><img src="assets/images/chronodisrup-logo.png" alt="">CHRONODISRUP</a>
+ <nav id="nav" aria-label="Main"><a href="index.html">Home</a><a href="services.html">Services</a><a class="on" href="projects.html">Work</a><a href="research.html">Research</a><a href="about.html">Company</a><a href="team.html">Team</a><a href="contact.html">Contact</a></nav>
+ <a class="btn" href="contact.html">Get in Touch &rarr;</a>
+ <button class="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+</div></header>
+<main><section class="ph "><div class="wrap"><div class="eyebrow">Selected work</div><h1>Ideas in <i>development.</i></h1><p>A selection of projects and tools across software, AI and security. The portfolio will grow as our repositories and documentation are organised.</p></div></section><section class="sec"><div class="wrap"><div class="gr"><article class="card"><h3>ChronoGPT</h3><p>An AI assistant project exploring conversational interfaces and lightweight access to AI capabilities.</p><div><span class="tag">Python</span><span class="tag">AI</span><span class="tag">Application</span></div></article><article class="card"><h3>ChronoCert</h3><p>A utility for inspecting TLS certificates and reviewing certificate information.</p><div><span class="tag">Python</span><span class="tag">Security</span><span class="tag">TLS</span></div></article><article class="card"><h3>Repo-scout</h3><p>A command-line project exploring repository discovery and technical reconnaissance workflows.</p><div><span class="tag">Python</span><span class="tag">CLI</span><span class="tag">GitHub</span></div></article></div></div></section><section class="sec"><div class="wrap"><h2>More in the works</h2><p class="t">Chronohash &middot; Chronoghost &middot; Zeect &middot; Exam Preparation</p><p class="t"><a class="btn" href="contact.html">Discuss a collaboration &rarr;</a></p></div></section></main>
+<section class="cta2" >
+ <div class="wrap">
+  <div><div class="brand"><img src="assets/images/chronodisrup-logo.png" alt="">CHRONODISRUP</div><small>Build &nbsp;&middot;&nbsp; Secure &nbsp;&middot;&nbsp; Grow</small></div>
+  <div class="c"><h2>Let’s build something remarkable together.</h2><p>Partner with us for your next project, collaboration or career opportunity.</p></div>
+  <a class="btn" href="contact.html">Get in Touch &rarr;</a>
+ </div>
+</section>
+<footer><div class="wrap">
+ <span>&copy; 2026 Chronodisrup. All rights reserved.</span>
+ <div class="m"><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a><a href="sitemap.xml">Sitemap</a></div>
+ <div class="soc">
+  <a href="https://github.com/disrup404" aria-label="GitHub" rel="noopener"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9 20v-3c-3 1-3-2-4-2M15 20v-3c0-1 0-2 1-3 3 0 4-2 4-4 0-1-.5-2-1-3 .3-1 .2-2 0-3-1 0-2 .5-3 1a8 8 0 00-5 0C9 5 8 4.5 7 4.5c-.2 1-.3 2 0 3-.5 1-1 2-1 3 0 2 1 4 4 4 1 1 1 2 1 3"/></svg></a>
+  <a href="mailto:chronodisrup@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></a>
+ </div>
+</div></footer>
+<button class="top" id="top" aria-label="Back to top">&uarr;</button>
+<script src="assets/js/main.js"></script>
 </body>
-
 </html>
