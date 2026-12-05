@@ -1,84 +1,55 @@
 # Chronodisrup
 
-Chronodisrup is an independent technology company focused on software engineering, digital products, cybersecurity and practical AI solutions.
+Chronodisrup is an independent technology company co-founded by Disrup and Chrono. Its work spans software engineering, Android and web applications, AI-assisted systems, developer tooling and responsible cybersecurity.
 
-**Live site:** https://chronodisrup.netlify.app/  
-**Repository:** https://github.com/disrup404/Chronodisrup-page  
+**Website:** https://disrup404.github.io/Chronodisrup-page/  
+**GitHub:** https://github.com/disrup404/Chronodisrup-page  
+**Founders:** https://github.com/disrup404 · https://github.com/chrono200  
 **Contact:** chronodisrup@gmail.com
 
-## Website
+## Website structure
 
-This is a static, multi-page HTML/CSS/JavaScript website. It has no package manager, framework build, or server-side runtime requirement.
+- `index.html` — Home
+- `about.html` — Company and engineering approach
+- `services.html` — Capabilities and engagement scope
+- `projects.html` — Curated public project catalogue
+- `team.html` — Founders
+- `contact.html` — Contact
+- `privacy.html`, `terms.html` — Legal information
+- `thanks.html` — Legacy form confirmation (not indexed)
 
-### Pages
+## Project portfolio and thumbnails
 
-- `/` — Home
-- `/about.html` — Company
-- `/services.html` — Services
-- `/projects.html` — Projects
-- `/team.html` — Team
-- `/contact.html` — Contact
-- `/privacy.html` — Privacy notice
-- `/terms.html` — Website terms
-- `/thanks.html` — Contact-form confirmation (not indexed)
+The Work page covers public repositories from both founders. Private repositories are intentionally excluded. Forks, concepts, prelaunch work and in-development applications are labelled rather than represented as finished client deliveries.
 
-### Project structure
+Thumbnail slots are reserved in each project card. Add project images under:
 
-```
-.
-├── index.html
-├── about.html
-├── services.html
-├── projects.html
-├── team.html
-├── contact.html
-├── privacy.html
-├── terms.html
-├── thanks.html
-├── assets/
-│   ├── css/style.css
-│   ├── js/main.js
-│   └── images/chronodisrup-logo.png
-├── netlify.toml
-├── robots.txt
-└── sitemap.xml
-```
+`assets/images/projects/<project-slug>.webp`
 
-Keep the lowercase `assets/css` and `assets/js` paths. Netlify's Linux build environment is case-sensitive. The older uppercase asset folders are not part of the current site.
+Current slugs are embedded in each card's `title` attribute and visible placeholder label. Recommended image size: 1200 × 675 (16:9), WebP, compressed for mobile. Replace the placeholder `.work-image` element with an `img` using the same class once the image is ready.
 
-## Deployment on Netlify
+## Hosting: GitHub Pages
 
-The repository is configured for a root-level static deployment in `netlify.toml`:
+This repository is configured to deploy the static site through GitHub Actions. The workflow publishes the repository root on every push to `main`.
 
-- **Repository:** `disrup404/Chronodisrup-page`
-- **Production branch:** `main`
-- **Base directory:** repository root (leave blank in the Netlify UI)
-- **Build command:** none
-- **Publish directory:** `.` (repository root)
+Expected URL: https://disrup404.github.io/Chronodisrup-page/
 
-With Git-based continuous deployment enabled, a new commit pushed to `main` should trigger a production deploy. In Netlify, verify that this exact repository is connected and that `main` is selected as the production branch. If the published site does not update after a successful GitHub push, check the Netlify Deploys page for the commit being built, confirm builds are active, and trigger a deploy after correcting the connection or settings.
+If the first workflow cannot deploy, open **Settings → Pages → Build and deployment → Source** and select **GitHub Actions**. GitHub documents the workflow setup here: https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages
 
-Netlify build settings are managed under **Project configuration → Developer settings → Continuous deployment → Build settings**. The production branch is configured under **Project configuration → Developer settings → Continuous deployment → Branches and deploy contexts**.
+## Contact
 
-## Contact form
-
-The contact form uses Netlify Forms (`data-netlify="true"`) and redirects to `thanks.html`. Form submissions are captured only when the site is built and published by Netlify with form detection enabled. Confirm the form appears under the site's **Forms** area after deployment and test it with a real submission. The form does not send through a custom backend.
-
-## Search indexing
-
-- `robots.txt` permits crawling and points crawlers to `sitemap.xml`.
-- `sitemap.xml` lists the public pages only.
-- The thank-you page is marked `noindex`.
-- Each public HTML page has a canonical URL and page-specific metadata.
-
-After deployment, submit `https://chronodisrup.netlify.app/sitemap.xml` in Google Search Console and inspect the homepage and key service pages.
+The contact page opens an email draft addressed to `chronodisrup@gmail.com`. This static site does not collect or store form submissions on a server.
 
 ## Local preview
 
-Open the repository in a local static server. For example, with Python installed:
+Run a local static server from the repository root:
 
 ```bash
 python3 -m http.server 8000
 ```
 
-Then visit `http://localhost:8000`.
+Then open `http://localhost:8000`.
+
+## Project status
+
+This portfolio is a directory of public source repositories and concepts, not a claim that every listed project is commercially released or hosted as a live service. Refer to each repository's README and releases for current build instructions and limitations.

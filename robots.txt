@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /thanks.html
 
-Sitemap: https://chronodisrup.netlify.app/sitemap.xml
+Sitemap: https://disrup404.github.io/Chronodisrup-page/sitemap.xml
