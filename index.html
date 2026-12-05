@@ -1,353 +1,131 @@
-
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="google-site-verification" content="dydenvd2fXwAqnSB5E9IrKr2bRoP8WhqFd0wEOyl5mg" />
-    <script>try { if (localStorage.getItem("chronodisrup-theme") !== "light") document.documentElement.classList.add("dark-theme"); } catch (_) { document.documentElement.classList.add("dark-theme"); }</script>
-<meta name="theme-color" content="#080c13">
-
-
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-
-<link rel="stylesheet" href="assets/CSS/site.css">
-<link rel="stylesheet" href="assets/CSS/theme-toggle.css">
-
-<meta name="description" content="Chronodisrup builds software, develops digital products and provides responsible cybersecurity services, penetration testing and AI solutions.">
-<title>Chronodisrup | Software Engineering, Cybersecurity & AI</title>
-
-    <link rel="canonical" href="https://chronodisrup.netlify.app/">
-    <meta property="og:type" content="website">
-    <meta property="og:site_name" content="Chronodisrup">
-    <meta property="og:title" content="Chronodisrup | Software Engineering, Cybersecurity & AI">
-    <meta property="og:description" content="Chronodisrup builds software, develops digital products and provides responsible cybersecurity services, penetration testing and AI solutions.">
-    <meta property="og:url" content="https://chronodisrup.netlify.app/">
-    <meta name="twitter:card" content="summary">
-    <meta name="twitter:title" content="Chronodisrup | Software Engineering, Cybersecurity & AI">
-    <meta name="twitter:description" content="Chronodisrup builds software, develops digital products and provides responsible cybersecurity services, penetration testing and AI solutions.">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#08090b">
+  <title>Chronodisrup — Technology, Built with Intent</title>
+  <meta name="description" content="Chronodisrup builds software, strengthens digital security and develops practical automation for organisations with serious ambitions.">
+  <link rel="canonical" href="https://chronodisrup.netlify.app/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Chronodisrup">
+  <meta property="og:title" content="Chronodisrup — Technology, Built with Intent">
+  <meta property="og:description" content="Software engineering, cybersecurity and automation. Considered solutions for complex work.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;1,400;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/CSS/mockup.css">
 </head>
-
-<body class="page-enter">
-
-<!-- FULL-SCREEN ANIMATED EARTH BACKGROUND -->
-<div class="ambient-earth" aria-hidden="true">
-    <div class="ambient-earth-globe">
-        <span class="ambient-earth-light"></span>
-    </div>
-
-    <div class="ambient-orbit ambient-orbit-a"></div>
-    <div class="ambient-orbit ambient-orbit-b"></div>
-    <div class="ambient-stars"></div>
-    <div class="ambient-vignette"></div>
-</div>
-
-<!-- HEADER -->
-<header class="header">
-    <a class="brand" href="index.html">
-        <img src="assets/images/chronodisrup-logo.png" alt="Chronodisrup logo">
-        <span>CHRONODISRUP</span>
+<body>
+  <div class="page-grain" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Chronodisrup home">
+      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M35 8A19 19 0 1 0 40 32M32 14A13 13 0 1 0 35 30M28 20A7 7 0 1 0 30 28M21 24h18"/></svg></span>
+      <span class="brand-name">CHRONODISRUP</span>
     </a>
-
-    <button class="menu-button" type="button" aria-label="Open navigation" aria-controls="primary-navigation" aria-expanded="false">
-        <span></span>
-        <span></span>
-    </button>
-
-    <nav class="nav" id="primary-navigation">
-        <a href="index.html">Home</a>
-        <a href="about.html">Company</a>
-        <a href="services.html">Services</a>
-        <a href="projects.html">Work</a>
-        <a href="team.html">People</a>
-        <a class="nav-cta" href="contact.html">Contact <b>↗</b></a>
-
-        <button class="theme-toggle" type="button" aria-label="Switch to dark theme" aria-pressed="false">
-            <span class="theme-icon" aria-hidden="true">◐</span>
-            <span class="theme-label">Dark mode</span>
-        </button>
+    <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a class="active" href="#top">Home</a>
+      <a href="#capabilities">Solutions <span class="chevron">⌄</span></a>
+      <a href="#work">Products</a>
+      <a href="#research">Research</a>
+      <a href="#company">Company <span class="chevron">⌄</span></a>
+      <a href="#careers">Careers</a>
+      <a href="#contact">Contact</a>
     </nav>
-</header>
+    <a class="header-cta" href="#contact">Get in touch <span>↗</span></a>
+  </header>
 
-<main>
-
-<!-- HERO -->
-<section class="hero wrap">
-
-    <div class="hero-copy reveal">
-        <div class="kicker">
-            <i></i>
-            SOFTWARE ENGINEERING&nbsp; / &nbsp;CYBERSECURITY
+  <main id="top">
+    <section class="hero">
+      <div class="hero-image" role="img" aria-label="Modern architectural city building"></div>
+      <div class="hero-shade"></div>
+      <div class="wrap hero-copy">
+        <div class="eyebrow">TECHNOLOGY <i></i> STRATEGY <i></i> IMPACT <b></b></div>
+        <h1>Technology<br>with <em>purpose.</em></h1>
+        <p>We design, build and secure digital systems for people doing meaningful work. Thoughtful engineering, grounded in the realities of business.</p>
+        <div class="hero-actions">
+          <a class="button button-light" href="#work">Explore our work <span>→</span></a>
+          <a class="text-link" href="#company">About Chronodisrup <span class="play">▷</span></a>
         </div>
+      </div>
+      <a class="scroll-cue" href="#company"><span class="mouse"><i></i></span>SCROLL</a>
+      <div class="hero-bottom-line"></div>
+    </section>
 
-        <h1>
-            Technology,<br>
-            <span>thoughtfully</span><br>
-            engineered.
-        </h1>
+    <section class="intro-section" id="company">
+      <div class="intro-copy">
+        <div class="section-tag">WHO WE ARE <span></span></div>
+        <h2>A technology company<br>built for <em>what matters.</em></h2>
+        <p>Chronodisrup is an independent technology company working across software engineering, digital security and automation. We take on difficult problems and build solutions that are useful, dependable and made to last.</p>
+        <a class="underlined-link" href="about.html">Our story <span>→</span></a>
+      </div>
+      <div class="office-image" role="img" aria-label="Contemporary technology workspace"></div>
+      <div class="capability-list" id="capabilities">
+        <a href="services.html#software"><span class="cap-icon">⌘</span><span><strong>Software Development</strong><small>Robust, scalable digital products.</small></span><b>↗</b></a>
+        <a href="services.html#security"><span class="cap-icon">◇</span><span><strong>Cybersecurity</strong><small>Stronger foundations for digital trust.</small></span><b>↗</b></a>
+        <a href="services.html#testing"><span class="cap-icon">⌘</span><span><strong>Penetration Testing</strong><small>Find weaknesses. Fix what matters.</small></span><b>↗</b></a>
+        <a href="services.html#automation"><span class="cap-icon">✳</span><span><strong>AI &amp; Automation</strong><small>Less friction. More useful work.</small></span><b>↗</b></a>
+      </div>
+    </section>
 
-        <p class="hero-intro">
-            We build digital products and engineer secure, dependable systems.
-            From software development to authorised security testing, we bring
-            clarity to complex technical work.
-        </p>
+    <section class="proof-strip" aria-label="Our disciplines">
+      <div><strong>01</strong><span>Software<br>engineering</span></div>
+      <div><strong>02</strong><span>Digital<br>security</span></div>
+      <div><strong>03</strong><span>Automation<br>&amp; intelligence</span></div>
+      <div><strong>04</strong><span>Technical<br>research</span></div>
+      <p>Built around the problem.<br>Measured by the outcome.</p>
+    </section>
 
-        <div class="hero-buttons">
-            <a class="btn btn-dark" href="services.html">
-                Explore our services <b>↗</b>
-            </a>
+    <section class="ecosystem-section" id="work">
+      <div class="ecosystem-intro">
+        <div class="section-tag">OUR ECOSYSTEM <span></span></div>
+        <h2>Useful by design.<br><em>Serious about detail.</em></h2>
+        <p>Our work spans custom platforms, developer tools and security-focused systems. Each project starts with a clear problem, not a fashionable technology.</p>
+        <a class="pill-link" href="projects.html">View our work <span>→</span></a>
+      </div>
+      <div class="project-cards">
+        <a class="project-card" href="projects.html"><span class="project-symbol">✦</span><strong>ChronoGPT</strong><small>Applied AI &amp; intelligent tools</small><span class="card-link">Explore <b>↗</b></span></a>
+        <a class="project-card" href="projects.html"><span class="project-symbol symbol-b">◇</span><strong>ChronoCert</strong><small>Security utilities &amp; TLS</small><span class="card-link">Explore <b>↗</b></span></a>
+        <a class="project-card" href="projects.html"><span class="project-symbol symbol-c">▦</span><strong>Developer tools</strong><small>Practical tools for better workflows</small><span class="card-link">Explore <b>↗</b></span></a>
+      </div>
+      <div class="research-panel" id="research">
+        <div class="planet-art" aria-hidden="true"></div>
+        <div class="section-tag">RESEARCH &amp; DEVELOPMENT <span></span></div>
+        <h2>Curiosity,<br>put to <em>work.</em></h2>
+        <p>We investigate emerging tools and techniques, test their value and turn sound ideas into practical systems.</p>
+        <a class="underlined-link" href="projects.html">Explore our thinking <span>→</span></a>
+      </div>
+    </section>
 
-            <a class="underlink" href="projects.html">
-                Discover our work <span>→</span>
-            </a>
-        </div>
-    </div>
+    <section class="principle-band" aria-label="The Chronodisrup principle">
+      <span class="quote-mark">“</span>
+      <blockquote>Good work is quiet about its ambition<br>and uncompromising about its execution.</blockquote>
+      <span class="principle-divider"></span>
+      <div class="principle-credit"><span class="credit-monogram">C</span><span><strong>The Chronodisrup principle</strong><small>Build carefully. Test thoroughly. Keep improving.</small></span></div>
+      <div class="slider-dots" aria-hidden="true"><i class="selected"></i><i></i><i></i></div>
+    </section>
 
-    
+    <section class="closing-section" id="contact">
+      <div class="closing-mark" aria-hidden="true"></div>
+      <div class="closing-brand">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M35 8A19 19 0 1 0 40 32M32 14A13 13 0 1 0 35 30M28 20A7 7 0 1 0 30 28M21 24h18"/></svg></span>
+        <span>CHRONODISRUP</span>
+        <small>Build · Secure · Grow</small>
+      </div>
+      <div class="closing-copy">
+        <h2>Let's build something<br><em>worth relying on.</em></h2>
+        <p>Tell us what you're working on. We'll bring the right questions.</p>
+      </div>
+      <a class="header-cta" href="contact.html">Get in touch <span>↗</span></a>
+    </section>
+  </main>
 
-    <div class="hero-foot">
-        
-        <span class="rule"></span>
-        <span>BUILD WITH INTENTION</span>
-        <span class="foot-right">SCROLL TO EXPLORE ↓</span>
-    </div>
-
-</section>
-
-<!-- STATEMENT -->
-<section class="statement section-pad">
-    <div class="wrap statement-grid">
-
-        <p class="section-label reveal">A DIFFERENT WAY TO BUILD</p>
-
-        <div class="reveal">
-            <h2>
-                Good technology begins<br>
-                with <em>good thinking.</em>
-            </h2>
-
-            <p class="statement-text">
-                Chronodisrup works across software engineering and cybersecurity.
-                We create useful systems, examine how they behave, and help make
-                them more resilient.
-            </p>
-        </div>
-
-    </div>
-</section>
-
-<!-- SERVICES -->
-<section class="services-preview section-pad wrap">
-
-    <div class="section-head reveal">
-        <div>
-            <p class="section-label">WHAT WE DO</p>
-            <h2>Engineering in<br>two disciplines.</h2>
-        </div>
-
-        <a class="underlink" href="services.html">
-            All capabilities <span>↗</span>
-        </a>
-    </div>
-
-    <div class="service-tiles">
-
-        <a class="service-tile software reveal" href="services.html#software">
-            <div class="tile-photo photo-code"></div>
-            <div class="tile-overlay"></div>
-
-            <div class="tile-content">
-                
-                <h3>Software<br>engineering</h3>
-                <p>
-                    Digital products, web platforms and custom software
-                    built around real requirements.
-                </p>
-                <b>Explore capability ↗</b>
-            </div>
-        </a>
-
-        <a class="service-tile security reveal" href="services.html#security">
-            <div class="tile-photo photo-security"></div>
-            <div class="tile-overlay"></div>
-
-            <div class="tile-content">
-                
-                <h3>Cybersecurity<br>& penetration testing</h3>
-                <p>
-                    Authorised testing and security assessment to identify
-                    weaknesses and improve resilience.
-                </p>
-                <b>Explore capability ↗</b>
-            </div>
-        </a>
-
-    </div>
-</section>
-
-<!-- IMAGE BREAK -->
-<section class="image-break">
-    <div class="image-break-bg"></div>
-
-    <div class="wrap image-break-content reveal">
-        <p class="section-label">THE DETAILS MATTER</p>
-
-        <h2>
-            From the first<br>
-            line of code to<br>
-            the final test.
-        </h2>
-
-        <a class="btn btn-light" href="about.html">
-            Discover Chronodisrup <b>↗</b>
-        </a>
-    </div>
-</section>
-
-<!-- PROJECTS -->
-<section class="work-preview section-pad wrap">
-
-    <div class="section-head reveal">
-        <div>
-            <p class="section-label">SELECTED WORK</p>
-            <h2>Ideas put<br>into practice.</h2>
-        </div>
-
-        <p class="head-description">
-            A growing collection of software projects, developer utilities
-            and technical experiments.
-        </p>
-    </div>
-
-    <div class="work-grid">
-
-        <a class="work-card reveal" href="projects.html">
-            <div class="work-art art-one">
-                <span>AI</span>
-                <div class="orbit-art"></div>
-            </div>
-
-            <div class="work-meta">
-                <h3>ChronoGPT</h3>
-                <span>AI / APPLICATION ↗</span>
-            </div>
-        </a>
-
-        <a class="work-card reveal" href="projects.html">
-            <div class="work-art art-two">
-                <span>SEC</span>
-                <div class="scan-art"></div>
-            </div>
-
-            <div class="work-meta">
-                <h3>ChronoCert</h3>
-                <span>SECURITY / TLS ↗</span>
-            </div>
-        </a>
-
-        <a class="work-card reveal" href="projects.html">
-            <div class="work-art art-three">
-                <span>DEV</span>
-                <div class="grid-art"></div>
-            </div>
-
-            <div class="work-meta">
-                <h3>Repo-scout</h3>
-                <span>DEVELOPER TOOLING ↗</span>
-            </div>
-        </a>
-
-    </div>
-
-    <a class="underlink all-work" href="projects.html">
-        View project index <span>→</span>
-    </a>
-
-</section>
-
-<!-- QUOTE -->
-<section class="quote-band">
-    <div class="wrap quote-wrap reveal">
-
-        <p class="section-label">A THOUGHT WORTH KEEPING</p>
-
-        <blockquote>
-            “The more I study, the more insatiable do I feel my genius for it to be.”
-        </blockquote>
-
-        <div class="quote-credit">
-            <span></span>
-            ADA LOVELACE
-            <small>— LETTER TO MARY SOMERVILLE, 1843</small>
-        </div>
-
-    </div>
-</section>
-
-<!-- CONTACT -->
-<section class="contact-strip section-pad">
-    <div class="wrap contact-strip-inner reveal">
-
-        <div>
-            <p class="section-label">HAVE A PROJECT IN MIND?</p>
-            <h2>
-                Let's make<br>
-                <em>something matter.</em>
-            </h2>
-        </div>
-
-        <a class="btn btn-dark" href="contact.html">
-            Talk to our team <b>↗</b>
-        </a>
-
-    </div>
-</section>
-
-</main>
-
-<!-- FOOTER -->
-<footer class="footer">
-
-    <div class="footer-main wrap">
-
-        <div>
-            <a class="brand footer-brand" href="index.html">
-                <img src="assets/images/chronodisrup-logo.png" alt="">
-                <span>CHRONODISRUP</span>
-            </a>
-
-            <p>
-                Software engineering<br>
-                and cybersecurity.
-            </p>
-        </div>
-
-        <div class="footer-nav">
-            <a href="services.html">Services</a>
-            <a href="projects.html">Work</a>
-            <a href="team.html">People</a>
-            <a href="contact.html">Contact</a>
-        </div>
-
-        <div class="footer-note">
-            Independent thinking.<br>
-            Thoughtful engineering.
-        </div>
-
-    </div>
-
-    <div class="footer-bottom wrap">
-        <span>© <span data-year></span> Chronodisrup</span>
-        <span>SOFTWARE ENGINEERING&nbsp;&nbsp; / &nbsp;&nbsp;CYBERSECURITY</span>
-        <a href="#top">BACK TO TOP ↑</a>
-    </div>
-
-</footer>
-
-<script src="assets/JS/site.js"></script>
-<script src="assets/JS/theme-toggle.js"></script>
-
+  <footer class="site-footer">
+    <span>© <i data-year></i> Chronodisrup. All rights reserved.</span>
+    <div><a href="contact.html">Privacy</a><a href="contact.html">Terms</a><a href="sitemap.xml">Sitemap</a></div>
+    <div class="social-links"><a href="https://x.com/" aria-label="X">𝕏</a><a href="https://github.com/disrup404" aria-label="GitHub">⌘</a><a href="https://linkedin.com/" aria-label="LinkedIn">in</a><a href="mailto:hello@chronodisrup.com" aria-label="Email">✉</a></div>
+  </footer>
+  <script src="assets/JS/mockup.js"></script>
 </body>
 </html>
