@@ -1,0 +1,66 @@
+name: Import Chronodisrup website ZIP
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  import:
+    if: contains(github.event.head_commit.message, 'Add import workflow') || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Extract approved website files
+        shell: bash
+        run: |
+          set -euo pipefail
+          test -f chronodisrup-website.zip
+          mkdir -p /tmp/chronodisrup-import
+          unzip -q chronodisrup-website.zip -d /tmp/chronodisrup-import
+          SRC=/tmp/chronodisrup-import/chronodisrup-website
+          test -d "$SRC"
+          cp "$SRC/index.html" .
+          cp "$SRC/about.html" .
+          cp "$SRC/services.html" .
+          cp "$SRC/projects.html" .
+          cp "$SRC/team.html" .
+          cp "$SRC/contact.html" .
+          mkdir -p assets/css assets/js
+          cp "$SRC/assets/css/style.css" assets/css/style.css
+          cp "$SRC/assets/js/main.js" assets/js/main.js
+          # Keep the repository's existing PNG logo and never import the ZIP's JPG.
+          test -f assets/images/chronodisrup-logo.png
+          # Update logo references in imported pages and assets, using correct relative paths.
+          python3 - <<'PY'
+          from pathlib import Path
+          files = [
+              Path("index.html"), Path("about.html"), Path("services.html"),
+              Path("projects.html"), Path("team.html"), Path("contact.html"),
+              Path("assets/css/style.css"), Path("assets/js/main.js")
+          ]
+          for p in files:
+              s = p.read_text(encoding="utf-8")
+              if p.parent == Path("assets/css") or p.parent == Path("assets/js"):
+                  s = s.replace("../images/chronodisrup-logo.jpg", "../images/chronodisrup-logo.png")
+                  s = s.replace("../images/chronodisrup-logo.jpeg", "../images/chronodisrup-logo.png")
+              else:
+                  s = s.replace("assets/images/chronodisrup-logo.jpg", "assets/images/chronodisrup-logo.png")
+                  s = s.replace("assets/images/chronodisrup-logo.jpeg", "assets/images/chronodisrup-logo.png")
+              s = s.replace("REPLACE-WITH-COMPANY-EMAIL", "chronodisrup@gmail.com")
+              p.write_text(s, encoding="utf-8")
+          PY
+          rm chronodisrup-website.zip
+      - name: Commit imported website
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.html about.html services.html projects.html team.html contact.html assets/css/style.css assets/js/main.js chronodisrup-website.zip
+          git commit -m "Import redesigned Chronodisrup website"
+          git push origin main
