@@ -82,11 +82,3 @@ python3 -m http.server 8000
 ```
 
 Then visit `http://localhost:8000`.
-
-## Before announcing a launch
-
-- Confirm founder names, roles and biographies on the Team page.
-- Verify that every project description reflects work that can be publicly shown and accurately describes its status.
-- Confirm the contact form appears in Netlify Forms and delivers submissions to the account.
-- Review the privacy notice and terms for the company's actual practices and applicable legal requirements.
-- Check all pages on mobile and desktop after the production deploy.
