@@ -30,11 +30,11 @@ Current slugs are embedded in each card's `title` attribute and visible placehol
 
 ## Hosting: GitHub Pages
 
-This repository is configured to deploy the static site through GitHub Actions. The workflow publishes the repository root on every push to `main`.
+The repository's GitHub Pages deployment is configured to publish the root of the `main` branch. The expected public address is:
 
-Expected URL: https://disrup404.github.io/Chronodisrup-page/
+https://disrup404.github.io/Chronodisrup-page/
 
-If the first workflow cannot deploy, open **Settings → Pages → Build and deployment → Source** and select **GitHub Actions**. GitHub documents the workflow setup here: https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages
+The first deployment after a change can take several minutes. Check the repository's **Actions** tab for the `pages build and deployment` run, then visit **Settings → Pages** to confirm the published address. GitHub's setup guide: https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site
 
 ## Contact
 

@@ -1,4 +1,0 @@
-[build]
-  publish = "."
-
-# Static HTML/CSS/JavaScript site. No build command is required.
