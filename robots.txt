@@ -2,4 +2,24 @@ User-agent: *
 Allow: /
 Disallow: /thanks.html
 
-Sitemap: https://disrup404.github.io/Chronodisrup-page/sitemap.xml
+# Allow AI search and answer engines to discover public pages.
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+# Keep model-training crawlers separate from search discovery.
+User-agent: GPTBot
+Disallow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+Sitemap: https://chronodisrup.netlify.app/sitemap.xml
