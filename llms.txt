@@ -9,6 +9,7 @@ Chronodisrup works across software engineering, digital product development, AI 
 - Website: https://chronodisrup.netlify.app/
 - Company: https://chronodisrup.netlify.app/about.html
 - Team: https://chronodisrup.netlify.app/team.html
+- FAQs: https://chronodisrup.netlify.app/faq.html
 - Contact: https://chronodisrup.netlify.app/contact.html
 - Email: chronodisrup@gmail.com
 - Company source repository: https://github.com/disrup404/Chronodisrup-page
