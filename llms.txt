@@ -11,7 +11,8 @@ Chronodisrup works across software engineering, digital product development, AI 
 - Team: https://chronodisrup.netlify.app/team.html
 - Contact: https://chronodisrup.netlify.app/contact.html
 - Email: chronodisrup@gmail.com
-- GitHub: https://github.com/disrup404
+- Company source repository: https://github.com/disrup404/Chronodisrup-page
+- Founder profile: https://github.com/disrup404
 - Co-founder projects: https://github.com/chrono200
 
 ## Services
