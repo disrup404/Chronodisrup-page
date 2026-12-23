@@ -1,0 +1,42 @@
+# Chronodisrup
+
+> Chronodisrup is an independent technology company building software products, practical developer tools and security-minded digital systems.
+
+## Company
+
+Chronodisrup works across software engineering, digital product development, AI integrations, workflow automation, developer tools and authorised cybersecurity assessments. The company describes project status honestly and distinguishes working products from prototypes and concepts.
+
+- Website: https://chronodisrup.netlify.app/
+- Company: https://chronodisrup.netlify.app/about.html
+- Team: https://chronodisrup.netlify.app/team.html
+- Contact: https://chronodisrup.netlify.app/contact.html
+- Email: chronodisrup@gmail.com
+- Company source repository: https://github.com/disrup404/Chronodisrup-page
+- Founder profile: https://github.com/disrup404
+- Co-founder projects: https://github.com/chrono200
+
+## Services
+
+- Software and product engineering: https://chronodisrup.netlify.app/services.html
+- Cybersecurity assessments: https://chronodisrup.netlify.app/services.html
+- AI and workflow automation: https://chronodisrup.netlify.app/services.html
+- Technical tools and integrations: https://chronodisrup.netlify.app/services.html
+
+Cybersecurity work is limited to systems the client owns or is explicitly authorised to assess. Engagements require an agreed scope and rules of engagement.
+
+## Selected work
+
+Chronodisrup publishes a portfolio of software projects, Android applications, developer tools, AI experiments and technical prototypes. Each listing should be treated according to its displayed project status.
+
+- Portfolio: https://chronodisrup.netlify.app/projects.html
+- Public repositories: https://github.com/disrup404
+- Co-founder repositories: https://github.com/chrono200
+
+## Important context
+
+Chronodisrup does not claim that every listed project is a finished commercial product or client delivery. Availability, scope, timelines and fees are confirmed separately for each engagement.
+
+## Policies
+
+- Privacy: https://chronodisrup.netlify.app/privacy.html
+- Website terms: https://chronodisrup.netlify.app/terms.html
