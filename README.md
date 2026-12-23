@@ -1,55 +1,32 @@
 # Chronodisrup
 
-Chronodisrup is an independent technology company co-founded by Disrup and Chrono. Its work spans software engineering, Android and web applications, AI-assisted systems, developer tooling and responsible cybersecurity.
+Chronodisrup is an independent technology company focused on software engineering, web and Android applications, AI-assisted systems, developer tools and responsible cybersecurity.
 
-**Website:** https://disrup404.github.io/Chronodisrup-page/  
-**GitHub:** https://github.com/disrup404/Chronodisrup-page  
-**Founders:** https://github.com/disrup404 · https://github.com/chrono200  
-**Contact:** chronodisrup@gmail.com
+**Official website:** https://chronodisrup.netlify.app/  
+**Company contact:** chronodisrup@gmail.com  
+**Website source:** https://github.com/disrup404/Chronodisrup-page  
+**Founders:** [Disrup](https://github.com/disrup404) · [Chrono](https://github.com/chrono200)
 
-## Website structure
+## What we build
 
-- `index.html` — Home
-- `about.html` — Company and engineering approach
-- `services.html` — Capabilities and engagement scope
-- `projects.html` — Curated public project catalogue
-- `team.html` — Founders
-- `contact.html` — Contact
-- `privacy.html`, `terms.html` — Legal information
-- `thanks.html` — Legacy form confirmation (not indexed)
+- Web applications and digital products
+- Android applications and assistant systems
+- AI-assisted software and developer tools
+- Software engineering experiments and research
+- Responsible cybersecurity and technical exploration
 
-## Project portfolio and thumbnails
+## Website
 
-The Work page covers public repositories from both founders. Private repositories are intentionally excluded. Forks, concepts, prelaunch work and in-development applications are labelled rather than represented as finished client deliveries.
+The public company website is hosted at [chronodisrup.netlify.app](https://chronodisrup.netlify.app/). The repository contains the website source, company information, services, project portfolio, team and contact pages.
 
-Thumbnail slots are reserved in each project card. Add project images under:
+## Project portfolio
 
-`assets/images/projects/<project-slug>.webp`
-
-Current slugs are embedded in each card's `title` attribute and visible placeholder label. Recommended image size: 1200 × 675 (16:9), WebP, compressed for mobile. Replace the placeholder `.work-image` element with an `img` using the same class once the image is ready.
-
-## Hosting: GitHub Pages
-
-The repository's GitHub Pages deployment is configured to publish the root of the `main` branch. The expected public address is:
-
-https://disrup404.github.io/Chronodisrup-page/
-
-The first deployment after a change can take several minutes. Check the repository's **Actions** tab for the `pages build and deployment` run, then visit **Settings → Pages** to confirm the published address. GitHub's setup guide: https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site
+The portfolio links to public repositories and selected work. A listing does not imply that every project is commercially released, production-hosted or delivered to a client. Check each project's own README and release history for its current status.
 
 ## Contact
 
-The contact page opens an email draft addressed to `chronodisrup@gmail.com`. This static site does not collect or store form submissions on a server.
+For company enquiries, use **chronodisrup@gmail.com** or the contact page on the official website.
 
-## Local preview
+---
 
-Run a local static server from the repository root:
-
-```bash
-python3 -m http.server 8000
-```
-
-Then open `http://localhost:8000`.
-
-## Project status
-
-This portfolio is a directory of public source repositories and concepts, not a claim that every listed project is commercially released or hosted as a live service. Refer to each repository's README and releases for current build instructions and limitations.
+Chronodisrup builds and documents its work in public where practical.
